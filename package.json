@@ -40,7 +40,7 @@
     "jest": "^30.5.2",
     "prettier": "^3.10.1",
     "semantic-release": "^26.0.1",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   },
   "prettier": "@valora/prettier-config",
   "release": {
